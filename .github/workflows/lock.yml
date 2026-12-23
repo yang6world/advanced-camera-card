@@ -6,9 +6,14 @@ on:
     - cron: '23 13 * * *'
   workflow_dispatch:
 
+permissions:
+  discussions: write
+  issues: write
+  pull-requests: write
+
 jobs:
   lock:
-    if: github.repository_owner == 'dermotduffy'
+    if: github.repository_owner == 'yang6world'
     runs-on: ubuntu-latest
     steps:
       - uses: dessant/lock-threads@v6.0.2
